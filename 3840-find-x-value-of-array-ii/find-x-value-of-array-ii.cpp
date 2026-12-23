@@ -9,7 +9,7 @@ private:
         tree[o].fill(0);
         int r = value % k;
         tree[o][r] = 1;
-        tree[o][k] = r;  // mul
+        tree[o][k] = r; 
     }
 
     void mergePre(const array<int, MAXK>& left, const array<int, MAXK>& right,
@@ -19,14 +19,9 @@ private:
         int mulL = left[k];
         int mulR = right[k];
         result[k] = (mulL * mulR) % k;
-
-        // Case 1: Entirely within the left interval
         for (int x = 0; x < k; x++) {
             result[x] = left[x];
         }
-
-        // Case 2: Contains the entire left interval, followed by a prefix of
-        // the right interval
         for (int x = 0; x < k; x++) {
             result[(mulL * x) % k] += right[x];
         }
