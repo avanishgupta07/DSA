@@ -143,6 +143,6 @@ Note: LeetCode submissions containing a `Solution` class require the LeetCode ju
 
 **Avanish Kumar Gupta**
 
-Software Development Engineer | LeetCode Knight | Backend Engineering | C++ | Java
+Software Development Engineer | LeetCode Knight | Backend Engineering | C++ |
 
 [GitHub](https://github.com/avanishgupta07) | [LeetCode](https://leetcode.com/u/avanishguptaaza/) | [LinkedIn](https://www.linkedin.com/in/avanish-kumar-gupta-332947409)
