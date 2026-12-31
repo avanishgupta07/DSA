@@ -9,6 +9,6 @@ public:
         else if( first[1]==second[0] || first[1]==second[1]){
             return first[1];
         }
-        return -1;
+        return 0;
     }
 };
