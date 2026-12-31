@@ -6,9 +6,6 @@ public:
         if(first[0]==second[0]|| first[0]==second[1]){
             return first[0];
         }
-        else if( first[1]==second[0] || first[1]==second[1]){
-            return first[1];
-        }
-        return 0;
+       return first[1];
     }
 };
